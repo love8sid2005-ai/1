@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Чистый Мир | Промышленный клининг</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Open+Sans:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка и Навигация -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">ЧИСТЫЙ <span>МИР</span></a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#hero">Главная</a></li>
+                    <li><a href="#about">О компании</a></li>
+                    <li><a href="#services">Услуги</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#calculator">Калькулятор</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+<!-- Главный баннер (Hero) -->
+<section class="hero" id="hero">
+    <div class="container hero-content">
+        <h1 class="hero-title">ПРОМЫШЛЕННЫЙ КЛИНИНГ <br><span>ДЛЯ БИЗНЕСА</span></h1>
+        <p class="hero-subtitle">Безупречная чистота складов, офисов, торговых центров и производств. Ваш комфорт — наша профессия.</p>
+        <div class="hero-buttons">
+            <a href="#calculator" class="btn btn-primary">Рассчитать стоимость</a>
+            <a href="#services" class="btn btn-outline">Наши услуги</a>
+            <!-- Добавленная кнопка -->
+            <a href="#contact" class="btn btn-outline">Оставить заявку</a>
+        </div>
+    </div>
+    <div class="hero-overlay"></div>
+</section>
+
+    <!-- О компании -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">О КОМПАНИИ</h2>
+                <p class="section-subtitle">«Чистый Мир» — это команда профессионалов, создающая эталон чистоты для коммерческой недвижимости с 2015 года.</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <div class="about-mission">
+                        <div class="mission-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+                        <h3>Наша Миссия</h3>
+                        <p>Устанавливать новые стандарты чистоты, которые способствуют успеху вашего бизнеса, создавая безопасную и комфортную среду для работы и развития.</p>
+                    </div>
+                    
+                    <div class="company-stats">
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="8">0</div>
+                            <div class="stat-label">Лет на рынке</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="200">0</div>
+                            <div class="stat-label">Клиентов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="5000">0</div>
+                            <div class="stat-label">Объектов</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number" data-target="99.8">0%</div>
+                            <div class="stat-label">Довольных клиентов</div>
+                        </div>
+                    </div>
+                    
+                    <div class="company-description">
+                        <p>Мы специализируемся на промышленном и коммерческом клининге, предоставляя комплексные решения для объектов любого масштаба и сложности. Наш подход сочетает передовые технологии, профессиональное оборудование и высококвалифицированный персонал.</p>
+                    </div>
+                </div>
+                
+                <div class="about-image-wrapper">
+                    <div class="about-image">
+                        <img src="images/about.jpg" alt="Команда Чистый Мир" class="main-image" onerror="this.src='https://via.placeholder.com/800x600/1a365d/ffffff?text=Команда+Чистый+Мир'">
+                        <div class="image-overlay">
+                            <div class="overlay-content">
+                                <i class="fas fa-award"></i>
+                                <h4>Сертифицированные специалисты</h4>
+                                <p>Международные стандарты качества</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="company-values">
+                        <div class="value-card premium">
+                            <div class="value-icon">
+                                <i class="fas fa-medal"></i>
+                            </div>
+                            <h4>Профессионализм</h4>
+                            <p>Обученные специалисты и проверенные технологии, соответствующие международным стандартам.</p>
+                        </div>
+                        <div class="value-card premium">
+                            <div class="value-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h4>Безопасность</h4>
+                            <p>Сертифицированные экологичные средства и бережное отношение к вашему имуществу.</p>
+                        </div>
+                        <div class="value-card premium">
+                            <div class="value-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <h4>Прозрачность</h4>
+                            <p>Фиксированная стоимость без скрытых платежей и четкие договорные обязательства.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- Отзывы -->
+<section class="section reviews" id="reviews">
+    <div class="container">
+        <h2 class="section-title">ОТЗЫВЫ КЛИЕНТОВ</h2>
+        <p class="section-subtitle">Что говорят о нашей работе руководители и менеджеры компаний</p>
+        
+        <div class="reviews-container">
+            <!-- Активный отзыв -->
+            <div class="review-active-wrapper" id="activeReview">
+                <!-- Активный отзыв будет загружен через JS -->
+            </div>
+            
+            <!-- Навигация -->
+            <div class="reviews-nav">
+                <button class="nav-btn prev-btn" id="prevReview">
+                    <i class="fas fa-chevron-left"></i>
+                    <span>Предыдущий</span>
+                </button>
+                
+                <div class="review-counter">
+                    <span class="current-review" id="currentReview">1</span>
+                    <span class="counter-divider">/</span>
+                    <span class="total-reviews">10</span>
+                </div>
+                
+                <button class="nav-btn next-btn" id="nextReview">
+                    <span>Следующий</span>
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <!-- Индикаторы отзывов -->
+            <div class="review-indicators" id="reviewIndicators">
+                <!-- Индикаторы будут добавлены через JS -->
+            </div>
+            
+            <!-- Кнопка просмотра всех отзывов -->
+            <button class="btn btn-outline view-all-btn" id="viewAllReviews">
+                <i class="fas fa-comments"></i>
+                <span>Показать все отзывы</span>
+            </button>
+        </div>
+        
+        <!-- Модальное окно со всеми отзывами -->
+        <div class="modal-overlay" id="allReviewsModal">
+            <div class="modal all-reviews-modal">
+                <button class="modal-close" id="closeReviewsModal">
+                    <i class="fas fa-times"></i>
+                </button>
+                
+                <div class="modal-header">
+                    <h3>Все отзывы</h3>
+                    <p>Что говорят наши клиенты о сотрудничестве</p>
+                </div>
+                
+                <div class="all-reviews-grid" id="allReviewsGrid">
+                    <!-- Все отзывы будут загружены через JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Услуги -->
+    <section class="section services" id="services">
+        <div class="container">
+            <h2 class="section-title">НАШИ УСЛУГИ</h2>
+            <p class="section-subtitle">Полный спектр клининговых услуг для коммерческой недвижимости.</p>
+            <div class="services-grid" id="servicesContainer">
+                <!-- Услуги будут добавлены через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Преимущества -->
+    <section class="section advantages" id="advantages">
+        <div class="container">
+            <h2 class="section-title">НАШИ ПРЕИМУЩЕСТВА</h2>
+            <p class="section-subtitle">Почему более 200 компаний доверяют нам чистоту своих объектов.</p>
+            <div class="advantages-grid">
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-clock"></i></div>
+                    <h3>Работаем 24/7</h3>
+                    <p>Готовы выполнять уборку в любое время суток, не мешая вашему бизнес-процессу.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-user-tie"></i></div>
+                    <h3>Персональный менеджер</h3>
+                    <p>За каждым клиентом закреплен специалист, который контролирует качество и оперативно решает вопросы.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-tools"></i></div>
+                    <h3>Профессиональное оборудование</h3>
+                    <p>Используем технику мировых брендов (Kärcher, Numatic) и экологичную химию.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-file-contract"></i></div>
+                    <h3>Фиксированный договор</h3>
+                    <p>Прозрачное ценообразование и четкие обязательства с гарантией результата.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-headset"></i></div>
+                    <h3>Мгновенная связь</h3>
+                    <p>Отдел контроля качества на связи 24/7. Реагируем на запросы в течение 15 минут.</p>
+                </div>
+                <div class="advantage-card">
+                    <div class="advantage-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Опыт на рынке</h3>
+                    <p>9 лет безупречной работы. Знаем все нюансы уборки сложных промышленных объектов.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Оборудование -->
+    <section class="section equipment" id="equipment">
+        <div class="container">
+            <h2 class="section-title">НАШЕ ОБОРУДОВАНИЕ</h2>
+            <p class="section-subtitle">Профессиональный арсенал для безупречного результата.</p>
+            <div class="equipment-grid" id="equipmentContainer">
+                <!-- Оборудование будет добавлено через JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Калькулятор -->
+    <section class="section calculator" id="calculator">
+        <div class="container">
+            <h2 class="section-title">КАЛЬКУЛЯТОР СТОИМОСТИ</h2>
+            <p class="section-subtitle">Рассчитайте предварительную стоимость услуг для вашего объекта.</p>
+            
+            <!-- Прогресс-бар -->
+            <div class="calculator-progress">
+                <div class="progress-steps">
+                    <div class="progress-step active" data-step="1">
+                        <div class="step-circle">1</div>
+                        <span class="step-label">Тип</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <div class="step-circle">2</div>
+                        <span class="step-label">Параметры</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <div class="step-circle">3</div>
+                        <span class="step-label">Расчёт</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="calculator-container">
+                <form id="calculatorForm">
+                    <!-- Шаг 1: Тип помещения -->
+                    <div class="form-step active" id="step1">
+                        <h3>Выберите тип помещения</h3>
+                        <div class="options-grid">
+                            <label class="option-card">
+                                <input type="radio" name="type" value="office" required>
+                                <div class="option-content">
+                                    <i class="fas fa-building"></i>
+                                    <span>Офис</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="type" value="warehouse">
+                                <div class="option-content">
+                                    <i class="fas fa-warehouse"></i>
+                                    <span>Склад</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="type" value="mall">
+                                <div class="option-content">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span>Торговый центр</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="type" value="production">
+                                <div class="option-content">
+                                    <i class="fas fa-industry"></i>
+                                    <span>Производство</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="type" value="showroom">
+                                <div class="option-content">
+                                    <i class="fas fa-car"></i>
+                                    <span>Автосалон</span>
+                                </div>
+                            </label>
+                        </div>
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-primary next-step" data-next="step2" disabled>Далее</button>
+                        </div>
+                    </div>
+
+                    <!-- Шаг 2: Параметры -->
+                    <div class="form-step" id="step2">
+                        <h3>Площадь помещения</h3>
+                        <div class="range-slider-container">
+                            <div class="range-slider">
+                                <input type="range" min="50" max="5000" value="500" class="slider" id="areaSlider">
+                                <div class="slider-tooltip" id="sliderTooltip">500 м²</div>
+                                <div class="slider-values">
+                                    <span>50 м²</span>
+                                    <span id="areaValue">500 м²</span>
+                                    <span>5000 м²</span>
+                                </div>
+                            </div>
+                            
+                            <div class="quick-areas">
+                                <button type="button" class="quick-area-btn" data-area="100">100 м²</button>
+                                <button type="button" class="quick-area-btn" data-area="500">500 м²</button>
+                                <button type="button" class="quick-area-btn" data-area="1000">1000 м²</button>
+                                <button type="button" class="quick-area-btn" data-area="5000">5000 м²</button>
+                            </div>
+                        </div>
+
+                        <h3>Периодичность уборки</h3>
+                        <div class="options-grid">
+                            <label class="option-card">
+                                <input type="radio" name="frequency" value="one-time" required>
+                                <div class="option-content">
+                                    <i class="fas fa-calendar-day"></i>
+                                    <span>Разово</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="frequency" value="daily">
+                                <div class="option-content">
+                                    <i class="fas fa-calendar-week"></i>
+                                    <span>Ежедневно</span>
+                                </div>
+                            </label>
+                            <label class="option-card">
+                                <input type="radio" name="frequency" value="weekly">
+                                <div class="option-content">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Еженедельно</span>
+                                </div>
+                            </label>
+                        </div>
+                        
+                        <div class="step-actions">
+                            <button type="button" class="btn btn-outline prev-step" data-prev="step1">Назад</button>
+                            <button type="submit" class="btn btn-primary">Рассчитать</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно результатов калькулятора -->
+    <div class="modal-overlay calculator-modal" id="calculatorModal">
+        <div class="modal calculator-result-modal">
+            <button class="modal-close" id="closeCalculatorModal">
+                <i class="fas fa-times"></i>
+            </button>
+            
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Ваш расчёт готов!</h3>
+                    <p>Мы подготовили детальный расчет для вашего объекта. Для получения коммерческого предложения свяжитесь с нами через удобный мессенджер:</p>
+                </div>
+                
+                <div class="calculation-details">
+                    <div class="detail-row">
+                        <span>Тип помещения:</span>
+                        <span id="modalType">—</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Площадь:</span>
+                        <span id="modalArea">—</span>
+                    </div>
+                    <div class="detail-row">
+                        <span>Периодичность:</span>
+                        <span id="modalFrequency">—</span>
+                    </div>
+                </div>
+                
+                <div id="resultForm">
+                    <div class="contact-info-block">
+                        <div class="messengers-container">
+                            <a href="https://t.me/cleanworld_bot" class="messenger-btn telegram" target="_blank">
+                                <i class="fab fa-telegram"></i>
+                                <span>Telegram</span>
+                            </a>
+                            
+                            <a href="https://wa.me/79999999999" class="messenger-btn whatsapp" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Контакты и Форма -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">КОНТАКТЫ</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Свяжитесь с нами</h3>
+                    <p>Готовы обсудить детали сотрудничества? Мы на связи!</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <div>
+                                <h4>Телефон</h4>
+                                <a href="tel:+79819812229">+7 (981) 981-22-29</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>E-mail</h4>
+                                <a href="mailto:clean.service7@mail.ru">clean.service7@mail.ru</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Режим работы</h4>
+                                <p>Круглосуточно, 7 дней в неделю</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="messengers">
+                        <a href="https://wa.me/79819812229" class="messenger-btn whatsapp" target="_blank">
+                            <i class="fab fa-whatsapp"></i> Написать в WhatsApp
+                        </a>
+                        <a href="https://t.me/cleanworld7" class="messenger-btn telegram" target="_blank">
+                            <i class="fab fa-telegram-plane"></i> Написать в Telegram
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Оставить заявку</h3>
+                    <p>Менеджер свяжется с вами в течение 15 минут</p>
+                    <form id="contactForm">
+                        <!-- Honeypot поле для защиты от спама -->
+                        <div style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden;">
+                            <label for="honeypot_confirm">Если вы человек, оставьте это поле пустым</label>
+                            <input type="text" id="honeypot_confirm" name="honeypot_confirm" autocomplete="off" tabindex="-1" />
+                        </div>
+                        
+                        <input type="text" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" name="phone" placeholder="Номер телефона" required>
+                        <textarea name="message" placeholder="Опишите ваш объект или задачу..." rows="4"></textarea>
+                        <button type="submit" class="btn btn-primary">Отправить заявку</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <a href="#" class="logo">ЧИСТЫЙ <span>МИР</span></a>
+                    <p>Профессиональный клининг для коммерческой недвижимости. Чистота как стандарт.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#services">Генеральная уборка</a></li>
+                        <li><a href="#services">Ежедневная уборка</a></li>
+                        <li><a href="#services">Уборка складов</a></li>
+                        <li><a href="#services">Послестроительная уборка</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <ul>
+                        <li><a href="tel:+79819812229"><i class="fas fa-phone"></i> +7 (981) 981-22-29</a></li>
+                        <li><a href="mailto:clean.service7@mail.ru"><i class="fas fa-envelope"></i> clean.service7@mail.ru</a></li>
+                        <li class="social-links">
+                            <a href="https://wa.me/79819812229" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://t.me/cleanworld7" target="_blank"><i class="fab fa-telegram"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 «Чистый Мир». Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для услуг/оборудования -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content">
+                <h3 id="modalTitle">Заголовок</h3>
+                <div id="modalText">Текст</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Заявка отправлена -->
+    <div class="modal-overlay" id="successModal">
+        <div class="modal success-modal">
+            <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+            <h3>Спасибо за заявку!</h3>
+            <p id="successMessage">Наш менеджер свяжется с вами в ближайшее время.</p>
+            <button class="btn btn-primary" id="closeSuccessModal">OK</button>
+        </div>
+    </div>
+
+    <!-- Уведомление -->
+    <div id="notification" class="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
